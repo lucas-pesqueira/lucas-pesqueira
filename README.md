@@ -9,7 +9,7 @@ Tengo 21 años y estudio Ingeniería en Informática en UADE (2° año). Me inte
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [radar](https://github.com/lucas-pesqueira/radar) | Herramienta que busca negocios chicos de EE. UU. con reseñas de Google sin responder y arma una lista de prospectos priorizada | Python, API de Apify |
-| [tinko-site](https://github.com/lucas-pesqueira/tinko-site) | Sitio web de Tinko Projects | HTML, CSS |
+| [tinko-site](https://github.com/lucas-pesqueira/tinko-site) | Sitio web de Tinko Projects, mi marca de desarrollo web | HTML, CSS |
 | [adivinaquienprogra3](https://github.com/lucas-pesqueira/adivinaquienprogra3) | Juego "¿Quién es quién?" con interfaz gráfica (TP grupal de Programación III) | Java |
 
 ### Contacto
